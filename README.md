@@ -39,6 +39,25 @@ An event discovery project designed around structured source ingestion, deduplic
 
 **Technical context:** Next.js, TypeScript, Prisma, PostgreSQL, GitHub Actions, Leaflet.
 
+## Additional projects — Digital product portfolio
+
+These projects broaden the portfolio across applied AI, geospatial applications, digital commerce, community platforms and electrical engineering. The links are user-provided project addresses; repository documentation and accessible public pages inform the descriptions.
+
+| Project | Product and technical focus | Application |
+| --- | --- | --- |
+| **Sokak Vitrini Dene** | AI virtual try-on, product-to-model imagery, identity-preservation evaluation, FASHN API, Next.js and Neon | [Explore](https://dene.sokakvitrini.com/) |
+| **VOLTAVIA** | Electrical engineering and consultancy website, energy and automation services, technical product catalog and quotation workflows | [Explore](https://www.voltavia.eu/) |
+| **Yaşam Rotam** | Location-aware daily planning, weather and budget constraints, PWA, geospatial APIs and PostgreSQL | [Explore](https://yasam.sokakvitrini.com/) |
+| **Sokak Sanatı ve Sahnesi** | Street-art discovery, live-performance mapping and AI-assisted content moderation workflows | [Explore](https://sanat.sokakvitrini.com/) |
+| **Sokak Keşfet** | Local food and art discovery, map filters, community submissions and moderation | [Explore](https://kesfet.sokakvitrini.com/) |
+| **Sokak Hafızası** | Location-based local history, source-attributed stories, historical photo comparison and moderated submissions | [Explore](https://hafiza.sokakvitrini.com/) |
+| **Sokak Vitrini 360** | Immersive panoramic tours, scene navigation, hotspots and cloud media storage | [Explore](https://360.sokakvitrini.com/) |
+| **Sokak Chat** | QR- and location-based access to local chat rooms and community interactions | [Explore](https://chat.sokakvitrini.com/) |
+| **Straßenvitrine** | Additional project with a German-language domain; technical scope pending verification | [Explore](https://www.strassenvitrine.de/) |
+| **CSKONE** | Additional Railway-hosted web project; technical scope pending verification | [Explore](https://cskone.up.railway.app/) |
+
+The project collection contains 14 linked applications, including the four featured projects above. Related products may share a platform or ecosystem; the count does not imply 14 independent codebases or verified commercial launches.
+
 ## Evaluation approach
 
 - Translate user requirements into observable acceptance criteria.
