@@ -1,11 +1,16 @@
 name: Capture public portfolio screenshots
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/capture-screenshots.yml'
+      - 'scripts/capture.mjs'
 permissions:
   contents: write
 jobs:
   capture:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
