@@ -60,7 +60,23 @@ An event discovery project designed around structured source ingestion, deduplic
 ## Project screenshots
 
 <!-- SCREENSHOTS:START -->
-Project interfaces can be explored through the application links above. Authentic screenshots will be added after successful capture of the public pages.
+### KINETRA Flow Studio
+
+[![Public application screenshot: KINETRA Flow Studio](assets/screenshots/kinetra.png)](https://kinetraflow.app/)
+
+### CueBuddy PRO
+
+[![Public application screenshot: CueBuddy PRO](assets/screenshots/cuebuddy.png)](https://cuebuddy.sokakvitrini.com/)
+
+### Sokak Vitrini
+
+[![Public application screenshot: Sokak Vitrini](assets/screenshots/sokak-vitrini.png)](https://sokakvitrini.com/)
+
+### Şehirde Bugün
+
+[![Public application screenshot: Şehirde Bugün](assets/screenshots/sehirde-bugun.png)](https://bugun.sokakvitrini.com/)
+
+Screenshots are public-interface captures; they do not certify backend functionality.
 <!-- SCREENSHOTS:END -->
 
 ## Opportunities
